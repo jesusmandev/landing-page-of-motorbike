@@ -67,7 +67,8 @@ export default function Section10CTA() {
     <section
       id="contacto"
       ref={containerRef}
-      className="relative w-full min-h-screen bg-black-pure overflow-hidden flex items-center justify-center bg-[url('/pictures%202/h2r-dark-bg.png')] bg-cover bg-center bg-no-repeat"
+      className="relative w-full min-h-screen bg-black-pure overflow-hidden flex items-center justify-center bg-cover bg-center bg-no-repeat"
+      style={{ backgroundImage: `url('${import.meta.env.BASE_URL}pictures 2/h2r-dark-bg.png')` }}
     >
       {/* Background gradient overlay for text readability */}
       <div className="absolute inset-0">
