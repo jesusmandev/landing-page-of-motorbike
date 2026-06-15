@@ -152,7 +152,7 @@ export default function Section4EngineSound() {
           >
             <div className="aspect-square rounded-2xl overflow-hidden bg-black-pure border border-kawasaki-green/30 flex items-center justify-center relative group">
               <img 
-                src="/pictures 2/motor.jpg" 
+                src={`${import.meta.env.BASE_URL}pictures 2/motor.jpg`} 
                 alt="Motor H2R" 
                 className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500"
               />
@@ -180,7 +180,7 @@ export default function Section4EngineSound() {
             {/* Audio Element */}
             <audio
               ref={audioRef}
-              src="/audio/audio.mp4"
+              src={`${import.meta.env.BASE_URL}audio/audio.mp4`}
               crossOrigin="anonymous"
             />
 

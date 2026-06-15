@@ -7,35 +7,35 @@ const details = [
     title: 'DISEÑO RADICAL',
     description:
       'La H2R es una obra maestra de forma y función. Cada línea y cada curva están diseñadas para cortar el aire a más de 300 km/h. Sin compromisos, solo perfección.',
-    image: '/pictures 2/wp1859224-the-ninja-h2r-wallpapers.jpg',
+    image: `${import.meta.env.BASE_URL}pictures 2/wp1859224-the-ninja-h2r-wallpapers.jpg`,
     alignment: 'left',
   },
   {
     title: 'RENDIMIENTO EXTREMO',
     description:
       'Diseñada para dominar la pista. El motor sobrealimentado entrega unos asombrosos 326 caballos de fuerza, propulsando la H2R de 0 a 200 km/h en 2.5 segundos.',
-    image: '/pictures 2/wp1890101-kawasaki-h2-wallpapers.jpg',
+    image: `${import.meta.env.BASE_URL}pictures 2/wp1890101-kawasaki-h2-wallpapers.jpg`,
     alignment: 'right',
   },
   {
     title: 'INGENIERÍA PRECISA',
     description:
       'Cada componente se calcula y prueba con precisión. Desde el chasis multitubular hasta la geometría de suspensión, no se deja nada al azar.',
-    image: '/pictures 2/wp2222069-kawasaki-ninja-h2-wallpapers.jpg',
+    image: `${import.meta.env.BASE_URL}pictures 2/wp2222069-kawasaki-ninja-h2-wallpapers.jpg`,
     alignment: 'left',
   },
   {
     title: 'MATERIALES PREMIUM',
     description:
       'Carrocería de fibra de carbono, escape de titanio, aluminio. Solo los mejores materiales son seleccionados para la H2R. Peso minimizado, rendimiento maximizado.',
-    image: '/pictures 2/wp4078163-kawasaki-ninja-wallpapers.jpg',
+    image: `${import.meta.env.BASE_URL}pictures 2/wp4078163-kawasaki-ninja-wallpapers.jpg`,
     alignment: 'right',
   },
   {
     title: 'PRECISIÓN SIN LÍMITES',
     description:
       'Ensamblada a mano por maestros técnicos. Cada H2R es una obra de arte. Su producción limitada garantiza exclusividad y calidad sin concesiones.',
-    image: '/pictures 2/wp5194798-kawasaki-ninja-h2r-4k-wallpapers.jpg',
+    image: `${import.meta.env.BASE_URL}pictures 2/wp5194798-kawasaki-ninja-h2r-4k-wallpapers.jpg`,
     alignment: 'left',
   },
 ];

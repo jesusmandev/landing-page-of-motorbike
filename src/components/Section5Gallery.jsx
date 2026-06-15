@@ -4,12 +4,12 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const galleryImages = [
-  { id: 1, title: 'Perfil Frontal', aspect: 'square', src: '/pictures 2/wp1859219-the-ninja-h2r-wallpapers.jpg' },
-  { id: 2, title: 'Vista Lateral', aspect: 'landscape', src: '/pictures 2/wp1859222-the-ninja-h2r-wallpapers.jpg' },
-  { id: 3, title: 'Detalle trasero', aspect: 'portrait', src: '/pictures 2/wp1859228-the-ninja-h2r-wallpapers.jpg' },
-  { id: 4, title: 'Vista Superior', aspect: 'square', src: '/pictures 2/wp2011468-ninja-h2r-wallpapers.jpg' },
-  { id: 5, title: 'Detalle del motor', aspect: 'portrait', src: '/pictures 2/wp4982913-kawasaki-ninja-h2r-4k-wallpapers.jpg' },
-  { id: 6, title: 'Toma de Acción', aspect: 'landscape', src: '/pictures 2/wp6291925-kawasaki-ninja-h2r-4k-wallpapers.jpg' },
+  { id: 1, title: 'Perfil Frontal', aspect: 'square', src: `${import.meta.env.BASE_URL}pictures 2/wp1859219-the-ninja-h2r-wallpapers.jpg` },
+  { id: 2, title: 'Vista Lateral', aspect: 'landscape', src: `${import.meta.env.BASE_URL}pictures 2/wp1859222-the-ninja-h2r-wallpapers.jpg` },
+  { id: 3, title: 'Detalle trasero', aspect: 'portrait', src: `${import.meta.env.BASE_URL}pictures 2/wp1859228-the-ninja-h2r-wallpapers.jpg` },
+  { id: 4, title: 'Vista Superior', aspect: 'square', src: `${import.meta.env.BASE_URL}pictures 2/wp2011468-ninja-h2r-wallpapers.jpg` },
+  { id: 5, title: 'Detalle del motor', aspect: 'portrait', src: `${import.meta.env.BASE_URL}pictures 2/wp4982913-kawasaki-ninja-h2r-4k-wallpapers.jpg` },
+  { id: 6, title: 'Toma de Acción', aspect: 'landscape', src: `${import.meta.env.BASE_URL}pictures 2/wp6291925-kawasaki-ninja-h2r-4k-wallpapers.jpg` },
 ];
 
 function Lightbox({ image, onClose }) {

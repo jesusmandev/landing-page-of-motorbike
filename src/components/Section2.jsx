@@ -92,7 +92,7 @@ export default function Section2() {
           >
             <div className="section2-image relative aspect-square lg:aspect-auto lg:h-96 rounded-2xl overflow-hidden bg-black-pure">
               <img 
-                src="/pictures 2/wp6291908-kawasaki-ninja-h2r-4k-wallpapers.jpg" 
+                src={`${import.meta.env.BASE_URL}pictures 2/wp6291908-kawasaki-ninja-h2r-4k-wallpapers.jpg`} 
                 alt="Engineered Without Compromise" 
                 className="w-full h-full object-cover object-center"
               />

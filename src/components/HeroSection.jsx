@@ -174,7 +174,7 @@ export default function HeroSection() {
       `}</style>
 
       <section ref={containerRef} className="hero" id="inicio">
-        <img src="/pictures/kawasaky.png" alt="Kawasaki Ninja H2R" className="hero-bg-img" />
+        <img src={`${import.meta.env.BASE_URL}pictures/kawasaky.png`} alt="Kawasaki Ninja H2R" className="hero-bg-img" />
         <div className="hero-overlay" />
 
         <Navbar />
