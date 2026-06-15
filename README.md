@@ -1,47 +1,50 @@
 # Kawasaki Ninja H2R - Premium Landing Page
 
-A cinematographic, luxury landing page experience for the Kawasaki Ninja H2R superbike.
+A cinematographic, luxury landing page experience for the Kawasaki Ninja H2R superbike. Built with modern web technologies for maximum performance and stunning visual effects.
 
 ## 🚀 Features
 
-- **Next.js 14** - Server components and modern React
-- **Tailwind CSS** - Utility-first styling
-- **GSAP & ScrollTrigger** - Advanced scroll animations
-- **Framer Motion** - Component animations and interactions
-- **Fully Responsive** - Mobile, tablet, and desktop optimized
-- **Performance Optimized** - Lazy loading, code splitting
-- **SEO Optimized** - Meta tags, semantic HTML
-- **Preloader** - Smooth page loading experience
+- **Vite** - Lightning-fast build tool and dev server
+- **React 18** - Modern component-based architecture
+- **Tailwind CSS** - Utility-first styling system
+- **GSAP & ScrollTrigger** - Advanced scroll-triggered animations
+- **Framer Motion** - Smooth component transitions and interactions
+- **Fully Responsive** - Optimized for mobile, tablet, and desktop
+- **High Performance** - Fast load times and smooth animations
+- **Modern Typography** - Syne and Space Mono fonts for premium feel
 
 ## 📋 Project Structure
 
 ```
-/app                      # Next.js app directory
-  layout.jsx            # Root layout
-  page.jsx              # Main landing page
-  globals.css           # Global styles
-/components               # All page sections
-  Preloader.jsx         # Loading screen
-  HeroSection.jsx       # Hero with video
-  Section2.jsx          # Engineered without compromise
-  Section3Specs.jsx     # Performance specs
-  Section4EngineSound.jsx # Audio player
-  Section5Gallery.jsx   # Image gallery with lightbox
-  Section6Speed.jsx     # Speed experience
-  Section7Aerodynamics.jsx # Technical specs
-  Section8Technology.jsx # Technology features
-  Section9Details.jsx   # Alternating content sections
-  Section10CTA.jsx      # Final call-to-action
-  Footer.jsx            # Footer navigation
-/lib                      # Utility functions
-  animations.js         # GSAP animation helpers
-/public                   # Static assets
-  /videos              # H2R video files
-  /audio               # Engine sound files
-  /pictures            # Image assets
-tailwind.config.js       # Tailwind configuration
-next.config.js          # Next.js configuration
-tsconfig.json           # TypeScript configuration
+/src
+  main.jsx              # React entry point
+  vite-env.d.ts        # Vite environment types
+  /app
+    layout.jsx         # Root layout component
+    page.jsx           # Main landing page
+    globals.css        # Global styles and animations
+  /components          # All page sections
+    Navbar.jsx         # Navigation header
+    HeroSection.jsx    # Hero with video background
+    Section2.jsx       # "Engineered Without Compromise"
+    Section3Specs.jsx  # Performance specifications
+    Section4EngineSound.jsx # Audio player with visualizer
+    Section5Gallery.jsx    # Masonry image gallery
+    Section6Speed.jsx      # Speed experience section
+    Section7Aerodynamics.jsx # Technical aerodynamics
+    Section8Technology.jsx  # Technology features
+    Section9Details.jsx     # Detail information blocks
+    Section10CTA.jsx        # Call-to-action section
+    Footer.jsx         # Footer navigation
+/public                # Static assets
+  /audio              # Engine sound files
+  /pictures           # H2R motorcycle images
+  favicon.svg         # Motorcycle icon favicon
+.vscode/settings.json # VS Code configuration
+tailwind.config.js    # Tailwind CSS config
+vite.config.js        # Vite configuration
+tsconfig.json         # TypeScript configuration
+postcss.config.js     # PostCSS configuration
 ```
 
 ## 🎨 Design System
@@ -60,10 +63,19 @@ tsconfig.json           # TypeScript configuration
 
 ## 🚀 Getting Started
 
+### Prerequisites
+
+- Node.js 16.x or higher
+- pnpm (recommended) or npm
+
 ### Installation
 
 ```bash
-# Install dependencies
+# Clone the repository
+git clone https://github.com/jesusmandev/landing-page-of-motorbike.git
+cd kawasaki-h2r
+
+# Install dependencies with pnpm
 pnpm install
 
 # Or with npm
@@ -76,51 +88,69 @@ npm install
 # Start development server
 pnpm dev
 
-# Visit http://localhost:3000
+# Visit http://localhost:5173
 ```
 
-### Build
+### Build & Deploy
 
 ```bash
 # Build for production
 pnpm build
 
-# Start production server
-pnpm start
+# Preview production build
+pnpm preview
+
+# Deploy to GitHub Pages
+pnpm run deploy
 ```
 
 ## 📦 Dependencies
 
-- **next**: ^14.0.0
-- **react**: ^18.3.0
-- **gsap**: ^3.12.2 (animations)
-- **framer-motion**: ^10.16.4 (component transitions)
-- **tailwindcss**: ^3.3.6 (styling)
+### Runtime Dependencies
 
-## 🎬 Sections
+- **react**: ^18.3.0 - React library
+- **react-dom**: ^18.3.0 - React DOM rendering
+- **gsap**: ^3.12.2 - Animation and ScrollTrigger
+- **framer-motion**: ^10.16.4 - Component transitions
+- **tailwindcss**: ^3.3.6 - Utility-first CSS
+- **clsx**: ^2.0.0 - Conditional classnames
+- **gh-pages**: ^6.3.0 - GitHub Pages deployment
 
-1. **Preloader** - Smooth loading screen with progress bar
-2. **Hero** - Full viewport video intro
-3. **Engineered** - Brand statement section
-4. **Specs** - Animated statistics (326 HP, 998cc, etc.)
-5. **Engine Sound** - Interactive audio player
-6. **Gallery** - Responsive image grid with lightbox
-7. **Speed** - Animated speedometer experience
-8. **Aerodynamics** - Technical specifications overlay
-9. **Technology** - Feature cards with hover effects
-10. **Details** - Alternating content blocks
-11. **CTA** - Final call-to-action section
-12. **Footer** - Navigation and links
+### Dev Dependencies
+
+- **vite**: ^8.0.16 - Build tool and dev server
+- **@vitejs/plugin-react**: ^6.0.2 - React support for Vite
+- **autoprefixer**: ^10.4.16 - CSS vendor prefixes
+- **postcss**: ^8.4.31 - CSS processing
+- **eslint**: ^8.52.0 - Code linting
+- **@types/react**: ^18.2.0 - React TypeScript types
+- **@types/react-dom**: ^18.2.0 - React DOM TypeScript types
+
+## 🎬 Sections (12 Components)
+
+1. **Navbar** - Navigation header with smooth scrolling
+2. **HeroSection** - Full viewport video intro with animated text overlays
+3. **Section2** - "Engineered Without Compromise" brand statement with parallax effects
+4. **Section3Specs** - Animated statistics cards (326 HP, 998cc engine displacement, etc.)
+5. **Section4EngineSound** - Interactive audio player with visual feedback
+6. **Section5Gallery** - Responsive masonry image grid
+7. **Section6Speed** - Animated speedometer showing 0-400 km/h performance
+8. **Section7Aerodynamics** - Technical specifications with overlay design
+9. **Section8Technology** - Feature cards showcasing advanced tech
+10. **Section9Details** - Alternating content blocks with rich descriptions
+11. **Section10CTA** - Final call-to-action section
+12. **Footer** - Navigation links and brand information
 
 ## ✨ Animation Features
 
-- Scroll-triggered animations
-- Parallax effects
-- Fade-in/fade-out transitions
-- Scale and rotation animations
-- Staggered animations
-- Hover effects with smooth transitions
-- Counter animations for statistics
+- **GSAP ScrollTrigger** - Scroll-triggered animations for immersive experience
+- **Parallax Effects** - Depth perception with layered element movement
+- **Fade & Scale Animations** - Smooth entrance and exit effects
+- **Staggered Animations** - Sequential animations on element groups
+- **Hover Effects** - Interactive feedback on all clickable elements
+- **Counter Animations** - Animated statistics and metrics
+- **SVG Animations** - Animated speedometer and graphics
+- **Framer Motion Transitions** - Component state change animations
 
 ## 📱 Responsive Design
 
@@ -131,28 +161,49 @@ pnpm start
 
 ## ♿ Accessibility
 
-- Semantic HTML structure
-- ARIA labels where needed
+- Semantic HTML5 structure
+- ARIA labels and roles
 - Keyboard navigation support
-- Color contrast compliance
-- Focus states for interactive elements
+- Color contrast compliance (WCAG AA)
+- Focus indicators on interactive elements
+- Responsive touch targets
+- Screen reader friendly
 
-## 🔍 SEO Optimization
+## 🔍 Performance
 
-- Dynamic metadata
-- Open Graph tags
-- Structured data
-- Image optimization
-- XML sitemap ready
+- Optimized bundle size with Vite
+- Fast development server with HMR
+- Lazy-loaded images and components
+- CSS-in-JS minimization
+- Tree-shaking of unused code
+- Efficient animations using GPU acceleration
 
 ## 📄 License
 
-© 2026 Kawasaki Premium. All rights reserved.
+© 2026 Kawasaki Premium. All rights reserved. This project is a premium landing page experience created for the Kawasaki Ninja H2R superbike.
+
+## 🌐 Live Demo
+
+View the live landing page: [https://jesusmandev.github.io/landing-page-of-motorbike](https://jesusmandev.github.io/landing-page-of-motorbike)
 
 ## 🤝 Contributing
 
-This is a premium brand experience. Modifications should maintain the luxury and performance aesthetic.
+This is a premium brand experience. Modifications should maintain the luxury, performance, and cinematographic aesthetic of the Kawasaki Ninja H2R brand.
 
-## 📞 Support
+## 📝 Environment Setup
 
-For issues or questions, contact: info@kawasaki.com
+Make sure you have the following configuration in your `.vscode/settings.json`:
+
+```json
+{
+  "css.lint.unknownAtRules": "ignore",
+  "tailwindCSS.emmetCompletions": true
+}
+```
+
+## 🛠️ Available Scripts
+
+- `pnpm dev` - Start development server
+- `pnpm build` - Build for production
+- `pnpm preview` - Preview production build locally
+- `pnpm deploy` - Deploy to GitHub Pages
